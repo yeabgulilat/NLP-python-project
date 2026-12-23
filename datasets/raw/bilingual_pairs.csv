@@ -1,0 +1,9 @@
+pair_id,topic,subtopic,english,amharic,source,source_type,verified,split
+P001,education,learning,"Students learn new skills through practice.","ተማሪዎች በልምምድ አዳዲስ ክህሎቶችን ይማራሉ።",custom,manually_created,true,train
+P002,education,knowledge_development,"Education helps people develop knowledge.","ትምህርት ሰዎች እውቀትን እንዲያዳብሩ ይረዳል።",custom,manually_created,true,train
+P003,technology,communication,"Technology improves communication.","ቴክኖሎጂ ግንኙነትን ያሻሽላል።",custom,manually_created,true,train
+P004,technology,computing,"Computers process information using instructions.","ኮምፒውተሮች መመሪያዎችን በመጠቀም መረጃን ያስኬዳሉ።",custom,manually_created,true,train
+P005,ai,machine_learning,"Machine learning enables computers to learn from data.","የማሽን መማር ኮምፒውተሮች ከመረጃ እንዲማሩ ያስችላል።",custom,manually_created,true,train
+P006,ai,problem_solving,"Artificial intelligence can help solve complex problems.","ሰው ሰራሽ አስተውሎት ውስብስብ ችግሮችን ለመፍታት ሊረዳ ይችላል።",custom,manually_created,true,train
+P007,healthcare,physical_fitness,"Regular exercise helps maintain good health.","መደበኛ የአካል እንቅስቃሴ ጥሩ ጤንነትን ለመጠበቅ ይረዳል።",custom,manually_created,true,train
+P008,agriculture,crop_irrigation,"Farmers need water to grow healthy crops.","ገበሬዎች ጤናማ ሰብሎችን ለማምረት ውሃ ያስፈልጋቸዋል።",custom,manually_created,true,train

@@ -1,0 +1,17 @@
+doc_id,pair_id,language,text,topic,subtopic,source,source_type,split
+P001_EN,P001,en,Students learn new skills through practice.,education,learning,custom,manually_created,train
+P001_AM,P001,am,ተማሪዎች በልምምድ አዳዲስ ክህሎቶችን ይማራሉ።,education,learning,custom,manually_created,train
+P002_EN,P002,en,Education helps people develop knowledge.,education,knowledge_development,custom,manually_created,train
+P002_AM,P002,am,ትምህርት ሰዎች እውቀትን እንዲያዳብሩ ይረዳል።,education,knowledge_development,custom,manually_created,train
+P003_EN,P003,en,Technology improves communication.,technology,communication,custom,manually_created,train
+P003_AM,P003,am,ቴክኖሎጂ ግንኙነትን ያሻሽላል።,technology,communication,custom,manually_created,train
+P004_EN,P004,en,Computers process information using instructions.,technology,computing,custom,manually_created,train
+P004_AM,P004,am,ኮምፒውተሮች መመሪያዎችን በመጠቀም መረጃን ያስኬዳሉ።,technology,computing,custom,manually_created,train
+P005_EN,P005,en,Machine learning enables computers to learn from data.,ai,machine_learning,custom,manually_created,train
+P005_AM,P005,am,የማሽን መማር ኮምፒውተሮች ከመረጃ እንዲማሩ ያስችላል።,ai,machine_learning,custom,manually_created,train
+P006_EN,P006,en,Artificial intelligence can help solve complex problems.,ai,problem_solving,custom,manually_created,train
+P006_AM,P006,am,ሰው ሰራሽ አስተውሎት ውስብስብ ችግሮችን ለመፍታት ሊረዳ ይችላል።,ai,problem_solving,custom,manually_created,train
+P007_EN,P007,en,Regular exercise helps maintain good health.,healthcare,physical_fitness,custom,manually_created,train
+P007_AM,P007,am,መደበኛ የአካል እንቅስቃሴ ጥሩ ጤንነትን ለመጠበቅ ይረዳል።,healthcare,physical_fitness,custom,manually_created,train
+P008_EN,P008,en,Farmers need water to grow healthy crops.,agriculture,crop_irrigation,custom,manually_created,train
+P008_AM,P008,am,ገበሬዎች ጤናማ ሰብሎችን ለማምረት ውሃ ያስፈልጋቸዋል።,agriculture,crop_irrigation,custom,manually_created,train

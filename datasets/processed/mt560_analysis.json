@@ -1,0 +1,147 @@
+{
+  "source": "MT560 English-Amharic",
+  "input_records": 30000,
+  "unique_pairs": 29999,
+  "duplicate_pairs": 1,
+  "empty_pairs": 0,
+  "short_pairs": 284,
+  "long_pairs": 6,
+  "missing_amharic_script": 109,
+  "unexpected_amharic_in_english": 0,
+  "average_english_characters": 104.74,
+  "average_amharic_characters": 65.24,
+  "common_english_words": [
+    [
+      "the",
+      30613
+    ],
+    [
+      "and",
+      16609
+    ],
+    [
+      "that",
+      7772
+    ],
+    [
+      "for",
+      5230
+    ],
+    [
+      "you",
+      4950
+    ],
+    [
+      "his",
+      3987
+    ],
+    [
+      "with",
+      3933
+    ],
+    [
+      "they",
+      3813
+    ],
+    [
+      "not",
+      3609
+    ],
+    [
+      "god",
+      3512
+    ],
+    [
+      "was",
+      3276
+    ],
+    [
+      "will",
+      3242
+    ],
+    [
+      "have",
+      3125
+    ],
+    [
+      "are",
+      2988
+    ],
+    [
+      "jehovah",
+      2865
+    ],
+    [
+      "from",
+      2746
+    ],
+    [
+      "who",
+      2701
+    ],
+    [
+      "what",
+      2653
+    ],
+    [
+      "them",
+      2536
+    ],
+    [
+      "their",
+      2477
+    ]
+  ],
+  "sample_pairs": [
+    {
+      "source_id": "MT560_000001",
+      "english": "The resemblance of these gods to Catholic \" saints \" was so striking that when the Spanish conquerors tried to \" Christianize \" the natives , these simply switched allegiance from their idols to church \" saints . \"",
+      "amharic": "እነዚህ አማልክት ከካቶሊክ \" ቅዱሳን \" ጋር መመሳሰላቸው የስፔይን ድል አድራጊዎች የአገሩን ተወላጆች \" ክርስቲያን \" ለማድረግ ሲሞክሩ ሕዝቡ ለጣዖቶቻቸው ይሰጡ የነበሩትን ክብር \" ለቅዱሳኑ \" መስጠት እንደጀመሩ በግልጽ ያሳያል ።"
+    },
+    {
+      "source_id": "MT560_000002",
+      "english": "So that the priests could not stand to minister by reason of the cloud : for the glory of the LORD had filled the house of God .",
+      "amharic": "የእግዚአብሔርም ክብር የእግዚአብሔርን ቤት ሞልቶት ነበርና ካህናቱ ከደመናው የተነሣ መቆምና ማገልገል አልተቻላቸውም ።"
+    },
+    {
+      "source_id": "MT560_000003",
+      "english": "When praying with them , he spoke of his desire that all his disciples be one , just as he and his Father are one .",
+      "amharic": "ኢየሱስ ከሐዋርያቱ ጋር ባሳለፈው የመጨረሻ ምሽት ፣ በመካከላቸው ያለው አንድነት እንደሚያሳስበው የሚያሳይ ሐሳብ ተናግሯል ።"
+    },
+    {
+      "source_id": "MT560_000004",
+      "english": "3 Obsessed With Beauty",
+      "amharic": "3 ልክ በላይ ለመልክ መጨነቅ"
+    },
+    {
+      "source_id": "MT560_000005",
+      "english": "( b ) What can help us be more comfortable when declaring the good news ?",
+      "amharic": "( ሀ ) ክርስቲያኖች ምሳሌያዊውን ጫማ ማድረጋቸው ምን ያመለክታል ?"
+    },
+    {
+      "source_id": "MT560_000006",
+      "english": "This account may reassure the child of Jehovah 's love and understanding despite his presence at religious ceremonies to which he is unaccustomed . - 2 Kings 5 : 17 - 19 .",
+      "amharic": "ይህ ታሪክ ልጁ ባልለመደው ሃይማኖታዊ ሥርዓት ላይ ቢገኝም የይሖዋ ፍቅርና አሳቢነት እንደማይለየው ሊያረጋግጥለት ይችላል ። - 2 ነገሥት 5 : 17 - 19"
+    },
+    {
+      "source_id": "MT560_000007",
+      "english": "God 's power was first demonstrated when he created his only - begotten Son , made in his image .",
+      "amharic": "የአምላክ ኃይል በመጀመሪያ የታየው በእሱ አምሳል የተፈጠረውን አንድያ ልጁን ሲፈጥር ነው ።"
+    },
+    {
+      "source_id": "MT560_000008",
+      "english": "Repentance - or the lack of it - is not always obvious .",
+      "amharic": "አንድ ሰው ንስሐ እንደገባና እንዳልገባ ማወቅ ሁልጊዜ ቀላል ላይሆን ይችላል ።"
+    },
+    {
+      "source_id": "MT560_000009",
+      "english": "How did David sin with respect to Bath - sheba , but what attitude did he display ?",
+      "amharic": "ሆኖም ምን ዓይነት ዝንባሌ አሳይቷል ?"
+    },
+    {
+      "source_id": "MT560_000010",
+      "english": "They are most adept at utilizing the winds - even tacking against prevailing westerlies to move southwest toward their destination .",
+      "amharic": "ወደ ላይ ሲመጥቁም በሰዓት 18 ኪሎ ሜትር መጓዝ ይችላሉ ።"
+    }
+  ]
+}

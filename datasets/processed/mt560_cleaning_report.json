@@ -1,0 +1,15 @@
+{
+  "input_records": 30000,
+  "candidate_records": 29632,
+  "rejected_records": 368,
+  "human_review_sample_size": 100,
+  "rejection_reasons": {
+    "english_too_short": 254,
+    "amharic_too_short": 132,
+    "missing_amharic_script": 109,
+    "english_too_long": 6,
+    "duplicate_pair": 1
+  },
+  "automatically_semantically_verified": false,
+  "random_seed": 42
+}

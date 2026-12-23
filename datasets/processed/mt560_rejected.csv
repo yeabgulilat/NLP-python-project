@@ -1,0 +1,369 @@
+source_id,english,amharic,source_dataset,license,human_verified,rejection_reason
+MT560_000066,R .,ኤስ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000125,KENYA,ኬንያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000170,According to the U.S .,ጂ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_000217,"Rusk ) , 10 / 15",10 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_000234,Water,ውኃ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000252,"Danner ) , 6 / 15",11 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_000322,Tiny,ትናንሽ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000487,_ Find :,ፈልግ ፦ ( _ F ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_000634,Scream .,ጩኹ ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000798,S .,ጂ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_000838,Account,የመድረክ ስም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_000912,Slovenian keymap,ስሎቪኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_001007,"The likeness of this world ' s life is only as water which We send down from the cloud , then the herbage of the earth of which men and cattle eat grows luxuriantly thereby , until when the earth puts on its golden raiment and it becomes garnished , and its people think that they have power over it , Our command comes to it , by night or by day , so We render it as reaped seed ; produce , as though it had not been in existence yesterday ; thus do We make clear the communications for a people who reflect .",የቅርቢቱ ሕይወት ምሳሌ ከሰማይ እንዳወረድነው ውሃ ፣ በእርሱም ሰውና እንስሳዎች ከሚበሉት የምድር በቃይ ተቀላቅሎበት ( እንደ ፋፋ ) ምድርም ውበትዋን በያዘችና ባጌጠች ጊዜ ባለቤቶችዋም በርሷ ላይ እነርሱ ቻዮች መኾናቸውን ባሰቡ ጊዜ ትእዛዛችን ሌሊት ወይም ቀን መጥቶባት ትላንት እንዳልነበረች የታጨደች እንዳደረግናት ብጤ ነው ፡ ፡ እንደዚሁም ለሚያስተነትኑ ሕዝቦች አንቀጾችን እናብራራለን ፡ ፡,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_001073,Part 1,ክፍል 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_001232,PAGE 19 .,ገጽ 19,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_001386,"9 : 1 , 2 , 21 .","9 : 1 , 2 , 21",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_001457,Installation Log,Interpolation,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_001847,"Wing of Nature 's Fliers , 2 / 09",2 / 09,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_001908,Finished,ፊኒሽ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_001985,Friday,ዓርብfull weekday name,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_002089,Edit,አስተካክል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_002260,19 : 8 .,19 : 8,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_002308,Solitaire,ነጥብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_002329,"10 : 7 , 20 - 24 .","10 : 7 , 20 - 24",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_002358,Levi .,ሌዊ ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_002489,147 : 1 .,147 : 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_002533,22nd,22ኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_002554,"16 , 17 . ( a ) What was Jesus ' attitude toward spiritual gatherings ?","16 , 17 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_002597,14 : 1 .,""" ጠቢብ ሴት ቤቷን ትሠራለች ፤ ተላላ ሴት ግን በገዛ እጇ ታፈርሰዋለች ። "" - ምሳሌ 14 : 1",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_002607,Gath,ጌት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_002638,Date,ቀን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_002683,"13 : 51 , 52 .","13 : 51 , 52",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_002736,Files,ፋይል ( _ F ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_002896,32 : 1 .,32 : 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_002976,"15 , 16 . ( a ) What effect does the world 's bad news have on righteous ones ?","15 , 16 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_003010,Surely !,አዎን እናስባለን !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_003073,"There is news and there is ETV news . #ETvDay - Mahlet ( @Mahlet_S ) April 1 , 2014","#ETvDay - Mahlet ( @Mahlet_S ) April 1 , 2014",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_003084,Lithuania,ሊቱአኒያን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_003094,Clip Width,ስፋት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_003155,"1 , 2 . ( a ) What request did Jesus make in his final prayer with his apostles ?","1 , 2 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_003187,A hint !,ግሩም ፍንጭ !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_003199,Dnieper,ድኒፕሮ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003326,Poverty .,ድህነት ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_003328,Toolbox,/ መሣሪያዎች / Toolbox,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_003386,sofa,ሶፋ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003396,19,11,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short;missing_amharic_script
+MT560_003522,11 : 23 .,11 : 23,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_003530,_ Search,ፈልግ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003566,Newton,ኒውተን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003613,Mugger,ማገር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003837,_ Wink,አሁኑኑ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003873,Venice,ቬኒስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_003925,A U.S .,ሁላችንም ነን ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_004009,_ Alignment :,ኩልኩል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_004056,14 : 14 .,14 : 14,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_004093,Jericho,ኢያሪኮ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_004118,25 : 20 - 23 .,25 : 20 - 23,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_004126,"Verily the Muslim men and Muslim women , and the believing men and the believing women , and the devout men and the devout women , and the men of veracity and the women of veracity , and the persevering men and the persevering women , and the men of humility and the women of humility and the almsgiving men and the almsgiving women , and the fasting men and the fasting women , and the men who guard their modesty and the women who guard their modesty , and the Allah @-@ remembering men and the Allah remembering women : Allah hath gotten ready for them forgiveness and mighty hire .",ሙስሊሞች ወንዶችና ሙስሊሞች ሴቶች ፣ ምእምናንና ምእምናትም ፣ ታዛዦች ወንዶችና ታዛዦች ሴቶችም ፣ እውነተኞች ወንዶችና እውነተኞች ሴቶችም ፣ ታጋሾች ወንዶችና ታጋሾች ሴቶችም ፣ አላህን ፈሪዎች ወንዶችና አላህን ፈሪዎች ሴቶችም ፣ መጽዋቾች ወንዶችና መጽዋቾች ሴቶችም ፣ ጿሚዎች ወንዶችና ጿሚዎች ሴቶችም ፣ ( ካልተፈቀደ ሥራ ) ብልቶቻቸውን ጠባቂዎች ወንዶችና ጠባቂ ሴቶችም ፣ አላህን በብዙ አውሺዎች ወንዶችና አውሺዎች ሴቶችም ፣ አላህ ለእነርሱ ምሕረትንና ታላቅን ምንዳ አዘጋጅቶላቸዋል ፡ ፡,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_004146,"Six Myths About Christianity , 11 / 1",11 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_004579,( Box ),( ሣጥን ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_004587,_ Work,_ ስራ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_004648,Slovak,ስሎቫክኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_004674,"54 : 7 , 8 .","54 : 7 , 8",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_004701,"12 , 13 . ( a ) What is significant about the year 1914 ?","12 , 13 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_004819,_ Models :,ሞዴል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_004881,"15 , 16 . ( a ) In his efforts to deceive us , what lies does Satan use ?","15 , 16 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_004932,Password,የይለፍ ቃል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_004933,Repent ?,ንስሐ መግባት ?,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_005152,Magadan,መጌዶን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_005165,_ Add,ጨምር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_005231,The Awake !,ንቁ !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_005276,"51 : 12 , 13 .","51 : 12 , 13",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_005277,"16 , 17 . ( a ) In what respects must we follow in Jesus ' footsteps ?","16 , 17 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_005343,Moreh,ሞሬ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_005352,He deserves to be praised in such a way .,አር .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_005394,11 / 15,9 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_005436,"YHWH ! ""","የ - ሐ - ወ - ሐ የሚለው ትርጉም ነው ! """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_005452,_ Scale,መለኪያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_005498,31 : 12 .,31 : 12 ፦ በጉባኤ ስብሰባዎች ላይ ልጆች ከትልልቆች ጋር አንድ ላይ ተቀምጠው ለማዳመጥና ለመማር ጥረት ማድረግ አለባቸው ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_005623,537 B.C.E .,በፊት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_005643,They say without vision people perish .,4pt 0in 5 .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_005777,"3 , 4 . ( a ) Jesus urged his disciples to do what ?","3 , 4 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_005838,"13 , 14 . ( a ) How was one brother strengthened after his wife died ?","13 , 14 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_005855,9 : 23 .,9 : 23,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_005988,Beth - shan,ገለዓድ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_006080,"6 , 7 . ( a ) Who only can find "" the very knowledge of God "" ?","6 , 7 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_006159,Refresh,በድጋሚ ጀምር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_006190,10 / 15,እውነትን የሚወዱ ወጣቶች ፣ 10 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_006255,12 / 15,1 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_006267,Part 5,ክፍል 5,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_006438,UnLock,ቆለፈ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_006616,Apr .,ሚያ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_006784,Harosheth,አሪሶት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_006835,Go To Array,Linux RAID MemberGo To Arrayvolume @-@ contents @-@ raid,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_006875,7 : 12 .,"አሜን ። "" - ራእይ 7 : 12",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_006933,MARI,ማሬ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_006961,6 : 16 - 23 .,6 : 16 - 23,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_007104,Project :,ዕቅድ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_007139,Hardly !,በፍጹም !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007159,Meshullam,ሜሶላም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_007218,115 : 16 .,115 : 16,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_007460,6 Sodium,6 በመቶ ሶዲየም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007654,cervix,ብልት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_007671,Tool icon,የመስሪያውን ምልክትcursor @-@ mode,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007702,The Word,ቃል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_007720,GLOBULINS,ግሎቡሊን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007761,PAGE 30,ገጽ 30,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007850,10 : 34 - 36 .,10 : 34 - 36,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_007875,73 : 28 .,73 : 28 NW,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_007934,About Me,ስለ ... ( _ A ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_007989,Wi _ dth,ስፋት ( _ D ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008080,Pictures,ሥዕሎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_008112,All Files,ፋይል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_008128,"Coming , 3 / 15",3 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_008171,"Ah , a lagani auna !",አለ ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_008173,ROMANIA,ሩማኒያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_008236,_ Show,አሳይ ( _ S ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008353,its trunk ?,ሥሩ ፣,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_008371,Hom _ e :,ስም ፦ ( _ N ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008372,_ Text,ጽሑፍtab @-@ style,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008438,True .,እውነት ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008532,Zwickau,ዝዊካው,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_008662,Clear,ሰርዝ ( _ L ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008669,Tiled,_ ፋይል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_008869,16 : 21 - 23 .,16 : 21 - 23,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_008872,BIBLE,መጽሐፍ ቅዱስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_009097,PROMISED LAND,ግብፅ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_009262,10 : 33 .,10 : 33,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_009376,18 : 15 - 17 .,18 : 15 - 17,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_009492,Herodotus,ሄሮዶተስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_009503,37 : 7 .,37 : 7,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_009511,"Likewise , after contrasting the blindness brought on by "" the god of this system of things "" with "" the illumination of the glorious good news , "" the apostle Paul said of our precious ministry : "" We have this treasure in earthen vessels , that the power beyond what is normal may be God 's and not that out of ourselves . We are pressed in every way , but not cramped beyond movement ; we are perplexed , but not absolutely with no way out ; we are persecuted , but not left in the lurch ; we are thrown down , but not destroyed . ""","በተመሳሳይም ሐዋርያው ጳውሎስ "" የዚህ ዓለም አምላክ "" ያመጣውን ዕውርነት ' ከክብራማው ምሥራች ብርሃን ' ጋር ካነጻጸረ በኋላ ውድ ስለሆነው አገልግሎታችን እንዲህ ብሏል : - "" የኃይሉ ታላቅነት [ "" ከወትሮው የበለጠ ኃይል ያገኘነው ፣ "" NW ] ከእግዚአብሔር እንጂ ከእኛ እንዳይሆን ይህ መዝገብ [ "" ውድ ሀብት ፣ "" NW ] በሸክላ ዕቃ ውስጥ አለን ፤ በሁሉ እንገፋለን እንጂ አንጨነቅም ፤ እናመነታለን እንጂ ተስፋ አንቈርጥም ፤ እንሰደዳለን እንጂ አንጣልም ፤ እንወድቃለን እንጂ አንጠፋም ። """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_009556,Hebrews,ዮናስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_009642,End time :,ቀን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_009654,red,3ኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_009657,Draw Number,ቍጥር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_009754,12 / 1,ቤተሰቦቹ ፣ 12 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_009758,"16 , 17 . ( a ) What types of people do we approach with the good news ?","16 , 17 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_009801,DIAMOND,አልማዝ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_009947,Seconds,Cosunit @-@ format,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_009981,Get set .,ተዘጋጅ ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_010065,On Twitter the #RespectTheConstitution hashtag created a buzz .,-- > / * Style Definitions * / table .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_010243,Initialization,Antialiasing,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_010292,Waldo,ዋልዶ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_010409,Western,ምዕራብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_010453,"Galileo , 6 / 15",1 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_010476,James,ጄምስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_010682,"103 : 8 , 9 , 14 .","103 : 8 , 9 , 14",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_010794,_ Normal,የተለመደ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_010924,Thai,ታይኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_010930,Me :,እኔ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_011015,"14 , 15 . ( a ) How important is Jehovah 's Kingdom to Jesus ?","14 , 15 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_011135,It says :,እንዲህ ይላል : -,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_011174,Dockable,መለኪያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_011257,THE WOMAN,ሴቲቱ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_011264,Pan view,ቅድመ ዕይታspace @-@ bar @-@ action,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_011380,Image,ምስሎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_011593,136 : 11 - 15 .,136 : 11 - 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_011635,Awake !,፣ አውስትራሊያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_011749,"17 , 18 . ( a ) What role does prayer play in resisting Satan ?","17 , 18 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_011883,_ Refresh,በድጋሚ ጀምር ( _ R ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_012138,Greenland,ግሪንላንድ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_012181,THE SERPENT,እባቡ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_012185,"6 , 7 . ( a ) What vision did Ezekiel receive , and what did it mean ?","6 , 7 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_012189,19 : 3 .,' የሰው ስንፍና መንገዱን ታጣምምበታለች ፣ ልቡም በይሖዋ ላይ ይቈጣል ። ' - ምሳሌ 19 : 3 የ1954 ትርጉም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_012382,_ 3x3,_ 3በ3,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_012510,"15 , 16 . ( a ) Why was Gamaliel 's action limited in its effectiveness ?","15 , 16 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_012527,3 : 13 - 17 .,3 : 13 - 17,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_012582,Oh no !,ወይ ጉድ !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_012921,"1 : 9 , 10 .","1 : 9 , 10",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_012936,ChemEng,ለውጥ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_012946,_ Select,ካርታ ምረጡ ፦ slot type,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_013078,PAGE 6,ገጽ 6,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_013263,2 : 3 .,2 : 3 ፦ ከይሖዋ የቁጣ ቀን ሊያድነን የሚችለው እሱ ብቻ ነው ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_013277,Height :,ቀኝ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_013280,9 + 1 + 1 = 11 .,9 + 1 + 1 = 11,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_013327,Alona,አሎና,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_013733,"4 , 5 . ( a ) How do Jehovah and Jesus show love for the flock ?","4 , 5 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_013767,Daniel,ል .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_014009,PAGE 31,ገጽ 31,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014049,"2 , 3 . ( a ) What similarities are drawn between the days of Noah and our time ?","2 , 3 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_014060,14 : 4 .,""" ምንጊዜም በጉ በሄደበት ሁሉ የሚከተሉት እነዚህ ናቸው ። "" - ራእይ 14 : 4",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014069,Madang,ማዳንግ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_014108,Finger,ጣት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_014239,Rejoice !,ደስ ይበላችሁ !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014389,_ Close Preview,_ ዝጋ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_014429,_ Custom,የተለመደው ዕይታ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014662,B.C.E .,ዓ . ዓ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014767,Moses,ሙሴ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_014783,Shona,ሾና,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_014871,Height,እርዝማኔ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014894,Go To,ሂድ ወደ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014904,Think .,በጥልቀት አስብበት ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_014959,3 : 1 ; Kingdom Interlinear .,3 : 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_014978,4 / 15,ታማኝነት ፣ 6 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_015147,Cnidus,ቀኒዶስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_015192,Alevin,አለቪን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_015265,"5 , 6 . ( a ) How was ancient Babylon humiliated ?","5 , 6 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_015268,"1 , 2 . ( a ) To what are some people devoted ?","1 , 2 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_015408,_ Back,ወደኋላ ( _ B ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_015524,CAMBODIA,ታይላንድ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_015651,SAHARA,ኒጀር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_015710,Location,ትግባር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_015773,"4 , 5 . ( a ) What warning did Jesus give his disciples ?","4 , 5 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_015792,Athens,አቴንስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_015885,Task List,የስራ ዝርዝር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_016025,"6 , 7 . ( a ) For what purpose did John perform baptisms ?","6 , 7 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_016087,AGE : 32,ዕድሜ ፦ 32,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_016188,"8 , 9 . ( a ) How did Jesus view his subjection to God ?","8 , 9 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_016367,Coptos,ኮፕቶስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_016637,WHY ?,ለምን ?,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_016665,Tue,ማክሰabbreviated weekday name,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_016681,18 : 15 .,18 : 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_016729,_ Serif,_ Serif ፦,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_016822,Once per month,በየወር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_016872,No Image,ምስሎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_017017,125 C.E .,125 ከክ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_017113,Centrifuge,መሀከል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_017282,A .,ዓ . ],michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_017290,When ?,መቼ ?,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_017317,"Next , focusing on specific accomplishments of God , Theophilus proceeds in a manner typical of his thorough and somewhat repetitious style , saying : "" For the heavens are His work , the earth is His creation , the sea is His handiwork ; man is His formation and His image ; sun , moon , and stars are His elements , made for signs , and seasons , and days , and years , that they may serve and be slaves to man ; and all things God has made out of things that were not into things that are , in order that through His works His greatness may be known and understood . ""","ቴዎፍሎስ ስለ አምላክ የጀመረውን ገለጻ በመቀጠል እንዲህ ይላል : - "" እርሱ ጽንፈ ዓለምን ስለሚገዛ ጌታ ነው ፣ ከሁሉ ነገር አስቀድሞ ስለነበረ አባት ነው ፣ ጽንፈ ዓለሙን አስውቦ የሠራ እርሱ ስለሆነ እርሱ ፈጣሪና ሠሪ ነው ፣ ከሁሉ በላይ ስለሆነ ከፍ ከፍ ያለ ነው ፣ በሁሉም ነገር ላይ ስለሚገዛና ሁሉ በሥሩ ስለሆነ ሁሉን ቻይ ነው ። """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_017328,BULGARIA,ቡልጋሪያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_017351,8 : 24 .,8 : 24,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_017393,19 : 9 .,19 : 9,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_017569,Folder :,ፋይል ክፈት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_017591,Theme ID,ጭብጥ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_017722,Attendee,ተሳታፊ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_017841,Kamaishi,ካማኢሺ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_017846,_ Background :,ላክ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_017921,12 : 15 - 21 .,12 : 15 - 21,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_018087,2 FRIDAY,2 ዓርብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_018158,2 Peter,2 ጴጥሮስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_018167,Drenelle,ድሬኔል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_018251,Larnaca,ላርናካ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_018614,canvas,ምንጣፍ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_018688,Limassol,ሊማዞል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_018749,"D . , Italy",ዲ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_019013,Think like a parent .,․ ․ ․ ․ ․,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_019039,4 : 31 .,4 : 31,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_019047,19 : 3 - 9 .,19 : 3 - 9,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_019110,Debug,አስተካክል,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_019126,71 : 16 - 18 .,71 : 16 - 18,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_019130,2 : 1 - 12 .,2 : 1 - 12,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_019145,_ Options,ምርጫዎች ጫን ( _ L ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_019248,4 : 5 .,4 : 5,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_019256,Layers :,ደረጃዎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_019267,23 : 16 - 18 .,23 : 16 - 18,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_019376,How so ?,ኤ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_019629,[ Chart ],[ ሠንጠረዥ ],michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_019863,Reims,ፓሪስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_019994,4 / 1,ጥላቻ በነገሠበት ዓለም ደግነት ለማሳየት መጣር ፣ 4 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020009,_ Fonts,የፊደል ቅርጽ ፦ ( _ F ) dialogs @-@ action,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020062,Awake !,የንቁ !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020115,_ Contact,አገናኝ ( _ C ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020318,SLOVENIA,ሀንጋሪ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_020389,_ Save,አስቀምጥ ( _ S ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020414,"19 : 33 , 34 .","19 : 33 , 34",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_020473,Manage Cookies,ኩኪዎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_020476,Hoshea,ሆሴዕ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_020485,"3 : 2 , 7 .","3 : 2 , 7",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_020511,"12 , 13 . ( a ) How did the apostles react when Jesus taught a Samaritan woman ?","12 , 13 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_020622,"5 : 12 , 13 .","5 : 12 , 13",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_020685,m / s,kilometers per hour,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_020842,2 : 24 .,2 : 24,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_020896,"6 , 7 . ( a ) Why must we first teach ourselves ?","6 , 7 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_020911,And you ?,አንተስ ?,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_020957,TUVALU,ቱቫሉ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_020961,55 : 9 .,55 : 9,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_020999,Joppa,ኢዮጴ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_021053,Neuron,ህዋሰ ነርቭ ( Neuron ),michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_021054,28 : 1 - 4 .,28 : 1 - 4,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_021096,"6 , 7 . ( a ) What reasons do we have for being appreciative of divine truth ?","6 , 7 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_021222,Paste,ለጥፍundo @-@ type,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_021262,11 : 7 .,11 : 7,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_021401,"""","ሆነብኝ ። """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_021523,Comedy,አስቂኝ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_021663,1 : 3 - 6 .,1 : 3 - 6,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_021692,Answer true or false .,ሀ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_021694,ANTIPAS,ያዕቆብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_022114,Contacts,% d ሴኮንዶች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022143,_ Options,& ምርጫዎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022175,July 2008,ሐምሌ 2008,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022242,Ashkelon,አስቀሎና,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022369,_ No image,ኒጀር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_022432,RACE !,ዘር !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_022470,13 : 1 .,13 : 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_022503,TURKEY,ቱርክ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_022838,How so ?,ይህን እንዴት እናውቃለን ?,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022847,Light :,ብርሃን ፦,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_022890,number,ቍጥር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_022986,"% A , % B % e % l : % M : % S % p",% b % d % l : % M % p,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_023330,Tororo,ቶሮሮ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_023406,"3 : 13 , 14 .","3 : 13 , 14",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_023421,_ Details,_ ዝርዝሮች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_023581,1 : 12 .,1 : 12 NW,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_023707,"The apostle Paul may have had in mind the decadent behavior of people in the first century when he wrote : "" God gave them up to disgraceful sexual appetites , for both their females changed the natural use of themselves into one contrary to nature ; and likewise even the males left the natural use of the female and became violently inflamed in their lust toward one another , males with males , working what is obscene and receiving in themselves the full recompense , which was due for their error . ""","ሐዋርያው ጳውሎስ እንደሚከተለው ብሎ የጻፈው በመጀመሪያው መቶ ዘመን የነበሩትን ሰዎች ወራዳ ምግባር በማሰብ ሊሆን ይችላል : - "" ስለዚህ እግዚአብሔር ለሚያስነውር ምኞት አሳልፎ ሰጣቸው ፤ ሴቶቻቸውም ለባሕርያቸው የሚገባውን ሥራ ለባሕርያቸው በማይገባው ለወጡ ፤ እንዲሁም ወንዶች ደግሞ ለባሕርያቸው የሚገባውን ሴቶችን መገናኘት ትተው እርስ በርሳቸው በፍትወታቸው ተቃጠሉ ፤ ወንዶችም በወንዶች ነውር አድርገው በስሕተታቸው የሚገባውን ብድራት በራሳቸው ተቀበሉ ። """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_023727,Main Connection Point,አገናኝ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_023787,Lines,መስመሮችArrow,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_023918,Create,ፍጠር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_023926,Writable,የተበላሸ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_023944,Semarang,ሰማራንግ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_024154,Manaure,ማናዉሬ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024160,11 / 15,የእውነተኛው አምልኮ ደጋፊዎች ( መዋጮዎች ) ፣ 11 / 1,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_024223,Kadesh,ቃዴስ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024290,27 : 11 .,እንዲያውም እነዚህን ድሎች ይሖዋን ለመንቀፍ ሳይጠቀምባቸው አይቀርም ። - ምሳሌ 27 : 11,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_024538,10 / 1,1 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_024580,a,ጠዋት,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024586,Desktop,ሠሌዳ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024648,1 month,1 ወር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024702,1st,1ኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_024738,10 : 11 .,በይሖዋ ሙሉ በሙሉ እስከታመንንና መንግሥቱን እስካስቀደምን ድረስ ፈጽሞ አናፍርም ። - ሮም 10 : 11,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_024757,12 : 4 .,12 : 4,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_025013,User ID 's :,ተጠቃሚ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_025053,Personal,የግልNew,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_025136,GUINEA,ጊኒ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_025161,Updated,አሻሽልCancel : Meeting Name,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_025199,_ Appearance,chess @-@ player,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_025223,"1 , 2 . ( a ) What does Lot 's experience in Sodom teach us ?","1 , 2 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_025282,17th,17ኛ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_025337,24 : 17 .,24 : 17 ፦ ዳዊት እርሱ በሠራው ኃጢአት መላው የእስራኤል ሕዝብ ሲሠቃይ በተመለከተበት ወቅት በጣም አዝኗል ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_025425,WAN,እና,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_025668,Adultery,ምንዝር,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_025799,"2 : 22 , 23 .","2 : 22 , 23",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_025846,The swollen abdomen of the honey ant is filled with sweet nectar,"Pages 10 , 11 , top : M Gillam / photographersdirect.com ; page 11 : © Wayne Lynch / age fotostock",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_025972,Short,አቋራጭ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_026111,[ Credit Line ],ቂሣርያ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_026298,"48 : 17 , 18 .","48 : 17 , 18",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_026529,characters,ፊደሎች,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_026608,"17 , 18 . ( a ) What principle helped Paul to serve without regrets ?","17 , 18 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_026622,Mr.,አቶ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_026691,3 : 12 .,3 : 12,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_026975,S .,ኬ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_026993,Extract,የተወጣጣ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027073,Current,የአሁኑን,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027124,"For instance , whatever one 's view of the Soviet stance on Christmas , it would be hard to argue with the following historical facts set out in the Great Soviet Encyclopedia : "" Christmas . . . was borrowed from the pre - Christian worship of gods ' dying and rising from the dead , ' which was especially prevalent among agricultural peoples who , in a period usually confined to the winter solstice from December 21 - 25 , annually celebrated the ' birth ' of the God - Savior , who wakens nature to new life . ""","በዓሉ ከታኅሣሥ 21 - 25 ባለው ጊዜ ውስጥ ቀኑ አጭር በሚሆንበት የክረምቱ ወቅት ላይ የሚከበር ሲሆን በተለይ በግብርና በሚተዳደሩ ሰዎች ዘንድ በጣም የተለመደ ነበር ። በዚህ መንገድ ተፈጥሮን አዲስ ሕይወት የሚዘራበት የአዳኙ አምላክ ' ልደት ' በየዓመቱ ይከበራል ። """,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_long
+MT560_027255,"8 , 9 . ( a ) What changes do those who accept the good news make ?","8 , 9 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_027334,6 : 24 - 29 .,6 : 24 - 29,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_027346,12 : 16 .,12 : 16,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_027417,Contacts,% d ሴኮንዶችExpand MyList Inline,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027503,EGYPT 60,ግብፅ 60,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027582,"7 : 28 , 29 .","7 : 28 , 29",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_027593,11 / 06,( ማስተርቤሽን ) ፣ 11 / 06,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027619,Hardly !,በፍጹም አላስወደዳቸውም !,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027661,Santiago,ሳንቲያጎ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027755,"and extended shade ,",በተዘረጋ ጥላ ሥርም ፡ ፡,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,duplicate_pair
+MT560_027762,YES | NO,አዎ | አይ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027862,65 C.E .,በኋላ 65 ከክ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_027912,16 : 8 .,16 : 8,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_027916,Normal,የተለመደ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_028236,A . always,ሀ .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_028277,"H . , United States",ኤች .,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_028279,"7 , 8 .","7 , 8 ስደት ቢደርስብንም መስበካችንን እንድንቀጥል ምን ይረዳናል ?",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_028544,3 : 21 .,3 : 21,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_028710,23 : 21 .,23 : 21,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_028750,8 / 07,ፍጥረት መጽሐፍ ፣ 8 / 07,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_028800,"16 , 17 . ( a ) Why do young people particularly need specialized attention and instruction today ?","16 , 17 .",michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_028838,2 : 8 .,2 : 8 የ1954 ትርጉም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_028859,"Father , 7 / 1",3 / 15,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,missing_amharic_script
+MT560_028868,Font name,የፊደሉ ቅርጽ ስም,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_028876,Ganges River,ፑንጃብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,amharic_too_short
+MT560_028986,Fiji,ፊጂ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_029109,18 : 6 .,18 : 6,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;missing_amharic_script
+MT560_029292,Vagnari,ቫንያሪ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short
+MT560_029551,Black,ሰዓትchess @-@ player,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_029561,Not yet .,ስል ጠየቅኩት ።,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_029788,PAGE 25 .,ገጽ 25,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_029811,Blue :,ሰማያዊ ፦,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short
+MT560_029936,Famine,ረሃብ,michsethowusu/english-amharic_sentence-pairs_mt560,CC-BY-4.0,false,english_too_short;amharic_too_short

@@ -1,0 +1,25 @@
+{
+    "status": "failed",
+    "errors": [
+        "Row 2: invalid verified value 'verified'."
+    ],
+    "warnings": [],
+    "statistics": {
+        "total_rows": 9,
+        "valid_rows": 8,
+        "verified_pairs": 8,
+        "unverified_pairs": 0,
+        "duplicate_ids": 0,
+        "duplicate_pairs": 0,
+        "topics": {
+            "education": 2,
+            "technology": 2,
+            "ai": 2,
+            "healthcare": 1,
+            "agriculture": 1
+        },
+        "splits": {
+            "train": 8
+        }
+    }
+}
